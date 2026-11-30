@@ -1,18 +1,6 @@
-### ¡Hola, soy Jonathan Huenuanca! 👋 |
+### ¡Hola👋 |
 
-**Ingeniero en Informática | Data Engineer Jr** — apasionado por convertir datos crudos en decisiones.
-
-Soy de **Santiago, Chile** y me especializo en el diseño y automatización de **pipelines ETL/ELT**, modelado dimensional y visualización de datos. Completé mi práctica profesional en **Tanner Servicios Financieros** (área de Normalización), donde integré fuentes de SQL Server, SharePoint y Excel corporativo en un Data Warehouse operacional, reduciendo tiempos de generación de reportes manuales.
-
-**Mi misión:** construir pipelines de datos confiables y escalables que ayuden a las empresas a tomar mejores decisiones basadas en datos.
-
-### Sobre mí
-
-- 🎓 Titulado en **Ingeniería en Informática** — INACAP (2021-2025)
-- 🏦 Experiencia en el sector financiero: ETL, esquemas estrella y automatización con Python + Power Automate
-- 🧠 Proyecto de título: pipeline de datos end-to-end con Machine Learning (clasificación de pacientes + API REST en Django)
-- 🌋 Analizo datos de sismos chilenos: tengo un [proyecto público de análisis sísmico](https://github.com/JAHP07/An-lisis-Exploratorio-y-Modelado-Predictivo-de-Datos-S-smicos-en-Chile)
-- 📚 Autodidacta y en constante aprendizaje: profundizando en PySpark, dbt y cloud (AWS)
+**Ingeniero en Informática | Data Engineer Jr**
 
 ### 🔧 Algunas tecnologías con las que trabajo
 
@@ -37,7 +25,4 @@ Soy de **Santiago, Chile** y me especializo en el diseño y automatización de *
 ![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/NOTEBOOKS-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### 📫 Contacto
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/jonathanhuenuanca)
-- 🌋 [Proyecto: Análisis Exploratorio y Modelado Predictivo de Datos Sísmicos en Chile](https://github.com/JAHP07/An-lisis-Exploratorio-y-Modelado-Predictivo-de-Datos-S-smicos-en-Chile)
